@@ -3,15 +3,15 @@
 -- ==========================================
 
 -- 1. Table Creation
-CREATE TABLE products (
-  product_id INT PRIMARY KEY, 
-  product_name VARCHAR(40), 
-  category VARCHAR(20),
-  brand VARCHAR(20), 
-  price DECIMAL(8,2), 
-  stock INT, 
-  added_on DATE
-);
+-- CREATE TABLE products (
+--   product_id INT PRIMARY KEY, 
+--   product_name VARCHAR(40), 
+--   category VARCHAR(20),
+--   brand VARCHAR(20), 
+--   price DECIMAL(8,2), 
+--   stock INT, 
+--   added_on DATE
+-- );
 
 -- 2. Data Insertion
 INSERT INTO products VALUES

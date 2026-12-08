@@ -1,8 +1,8 @@
 -- Student Marks TABLE
-CREATE TABLE student_marks (
-  record_id INT PRIMARY KEY, student_name VARCHAR(20), department VARCHAR(10),
-  subject VARCHAR(20), marks INT, semester INT
-);
+-- CREATE TABLE student_marks (
+--   record_id INT PRIMARY KEY, student_name VARCHAR(20), department VARCHAR(10),
+--   subject VARCHAR(20), marks INT, semester INT
+-- );
 
 INSERT INTO student_marks VALUES
 (1,'Anil','CSE','Maths',78,1),(2,'Anil','CSE','Programming',88,1),
