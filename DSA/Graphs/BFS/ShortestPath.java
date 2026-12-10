@@ -33,7 +33,8 @@ public class ShortestPath
 	        for(int x : graph.get(node)){
 	            if(distance[x] == -1){
 	                distance[x] = distance[node] + 1;
-	                q.add(x); 
+	                q.add(x);
+					
 	            }
 	        }
 	    }
