@@ -18,7 +18,7 @@ class directcycleDetector{
 	   
 	    boolean[] visited=new boolean[V];
 	    boolean[] pathVisited=new boolean[V];
-	    System.out.println(cycleExist(0,-1,graph,visited));
+	    System.out.println(cycleExist(0,graph,visited,pathVisited));
 	    
 	}
 	public static boolean cycleExist(int start,ArrayList<ArrayList<Integer>>graph,boolean[] visited,boolean[] pathVisited){
@@ -34,7 +34,7 @@ class directcycleDetector{
 	           return true;
 	       }
 	   }
-	   pathVisited[next]=false;
+	   pathVisited[start]=false;
 	   return false;
 	}
 }
