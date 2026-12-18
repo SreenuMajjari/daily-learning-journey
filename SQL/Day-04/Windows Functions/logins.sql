@@ -1,7 +1,7 @@
-CREATE TABLE sales_items (item_id INT PRIMARY KEY, category VARCHAR(12), product VARCHAR(15), amount INT);
-CREATE TABLE monthly_revenue (rev_id INT PRIMARY KEY, month_date DATE, revenue INT);
-CREATE TABLE logins (login_id INT PRIMARY KEY, user_name VARCHAR(10), login_date DATE);
-CREATE TABLE contacts (contact_id INT PRIMARY KEY, full_name VARCHAR(12), email VARCHAR(20));
+-- CREATE TABLE sales_items (item_id INT PRIMARY KEY, category VARCHAR(12), product VARCHAR(15), amount INT);
+-- CREATE TABLE monthly_revenue (rev_id INT PRIMARY KEY, month_date DATE, revenue INT);
+-- CREATE TABLE logins (login_id INT PRIMARY KEY, user_name VARCHAR(10), login_date DATE);
+-- CREATE TABLE contacts (contact_id INT PRIMARY KEY, full_name VARCHAR(12), email VARCHAR(20));
 
 INSERT INTO sales_items VALUES
 (1,'Electronics','Laptop',12000),(2,'Electronics','Phone',8500),(3,'Electronics','Tablet',15000),
