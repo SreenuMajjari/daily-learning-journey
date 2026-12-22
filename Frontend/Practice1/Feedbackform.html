@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="Author" content="Sreenu">
+    <meta name="Description" content="Feed backForm">
+    <meta name="viewport" content="width=device-width,intial-scale=1.0">
+    <title>My Feedback Form</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+
+<body>
+    <header>
+        <h1>My FeedBack Form</h1>
+    </header>
+    <main>
+        <form action="#" method="post">
+            <ul>
+                <li>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </li>
+
+                <li>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="abcd@gmail.com" required>
+                </li>
+
+                <li>
+                    <label for="pass">Password:</label>
+                    <input type="password" id="pass" name="pass" required>
+                </li>
+            </ul>
+
+            <ul>
+                <li>Please check all the emotions that apply to you:
+                    <ul>
+                        <li>Angry <input type="checkbox" name="emotion" value="angry"></li>
+                        <li>Sad <input type="checkbox" name="emotion" value="sad"></li>
+                        <li>Happy <input type="checkbox" name="emotion" value="happy"></li>
+                        <li>Ambivalent <input type="checkbox" name="emotion" value="ambivalent"></li>
+                    </ul>
+                </li>
+
+
+
+                <li>How satisfied were you with our service
+                    <ul>
+                        <li>Very satisfied <input type="checkbox" name="satisfaction" value="very-satisfied"></li>
+                        <li>satisfied <input type="checkbox" name="satisfaction" value="satisfied"></li>
+                        <li>Didn't care <input type="checkbox" name="satisfaction" value="neutral"></li>
+                        <li>Dissatisfied <input type="checkbox" name="satisfaction" value="dissatisfied"></li>
+                        <li>Very dissatisfied <input type="checkbox" name="satisfaction" value="very-dissatisfied"></li>
+                    </ul>
+                </li>
+
+                <li>
+                    <label for="comments">Further Comments:</label>
+                    <textarea id="comments" name="comments" rows="10" cols="10"></textarea>
+                </li>
+
+                <li>
+                    <label for="fileupload">Bio Photo:</label>
+                    <input type="file" id="fileupload" name="fileupload">
+                </li>
+
+                <li>
+                    <label for="city">Location Visited:</label>
+                    <input type="text" id="city" name="city">
+                </li>
+
+                <li>
+
+                    <input type="submit" id="submit">
+                </li>
+            </ul>
+
+        </form>
+    </main>
+
+</body>
+
+</html>
