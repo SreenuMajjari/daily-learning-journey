@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rock Paper Scisor</title>
+  </head>  
+
+  <body>
+    <p>Rock Paper Scisor Game</p>
+
+    <button onclick="
+    let computer=Math.random();
+    let sys='';
+    if(computer < 1/3){
+      sys='Rock';
+    }
+    else if(computer < 2/3){
+      sys='Paper';
+    }
+    else{
+      sys='Scisor';
+    }
+    let user='Rock';
+    console.log(`User: ${user}`);
+    console.log(`Computer: ${sys}`);
+    
+    let result;
+    if(sys == 'Rock' && user == 'Rock'){
+      result='Tie';
+    }
+    else if(sys == 'Scisor' && user == 'Rock'){
+      result ='You Win';
+    }
+    else{
+      result='You Loose';
+    }
+    console.log(alert(`User: ${user} Computer: ${sys} Resullt: ${result}`));
+    ">Rock</button>
+
+
+    <button onclick="
+    let computer1=Math.random();
+    let sys1='';
+    if(computer1 < 1/3){
+      sys1='Rock';
+    }
+    else if(computer1 < 2/3){
+      sys1='Paper';
+    }
+    else{
+      sys1='Scisor';
+    }
+    let user1='Paper';
+    
+    let result1;
+    if(sys1 == 'Rock' && user1 == 'Paper'){
+      result1='You Win';
+    }
+    else if(sys1 == 'Scisor' && user1 == 'Paper'){
+      result1 ='You Loose';
+    }
+    else{
+      result1='Tie';
+    }
+    console.log(alert(`User: ${user1} Computer: ${sys1} Resullt: ${result1}`));
+    ">Paper</button>
+
+
+    <button onclick="
+    let computer2=Math.random();
+    let sys2='';
+    if(computer2 < 1/3){
+      sys2='Rock';
+    }
+    else if(computer2 < 2/3){
+      sys2='Paper';
+    }
+    else{
+      sys2='Scisor';
+    }
+    let user2='Scisor';
+    
+    let result2;
+    if(sys2 == 'Rock' && user2 == 'Scisor'){
+      result2='You Loose';
+    }
+    else if(sys2 == 'Scisor' && user2 == 'Scisor'){
+      result2 ='Tie';
+    }
+    else{
+      result2='You Win';
+    }
+    console.log(alert(`User: ${user2} Computer: ${sys2} Resullt: ${result2}`));
+    ">Scisor</button>
+
+    <script>
+
+    </script>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Objects</title>
+  </head>
+
+  <body>
+    <script>
+      console.log(localStorage.getItem('mesaage'));
+      /*
+      const products={
+        price:230000,
+        name:'Fridge'
+        
+      }
+      products.name='House';
+      products.area='Near Jumbilee Hills';
+      console.log(products);
+      products.bargain='10000';
+      console.log(products);
+      products.zsecurity='yes';
+      console.log(products);
+
+      delete products.zsecurity;
+      console.log(products);
+      */
+      const product2={name:'Shirts',rating:{start:4.5,count:100},fun : function myfunction(){ console.log('We are in the Object mehtod.')}};
+      console.log(product2['name']);
+      console.log(product2['rating']);
+      console.log(product2.fun);
+      console.log(typeof JSON.stringify(product2));
+
+      const jsonString=JSON.stringify(product2);
+      console.log(jsonString);
+      console.log(JSON.parse(jsonString));
+      localStorage.setItem('mesaage','Hello');
+    </script>
+  </body>
+
+</html>
