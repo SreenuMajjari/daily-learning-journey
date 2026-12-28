@@ -1,0 +1,105 @@
+<!-- 
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Practice Lesson 07</title>
+  </head>
+
+  <body>
+
+    <script>
+      function convertToFahr(celcius){
+        let fah = (celcius * 9)/5 + 32;
+        console.log(fah);
+      }
+
+      function convertToCelcius(fahren){
+        let celcius = (fahren-32)*5/9;
+        console.log(celcius);
+      }
+      function convertToTemp(degrees,units){
+        if(units == 'C'){
+          let fah = (degrees * 9)/5 + 32;
+          console.log(fah+'F');
+        }
+        else{
+          let cel= (degrees-32)*5/9;
+          console.log(cel+'C');
+        }
+        
+        
+      }
+      convertToTemp(86,'F')
+      convertToTemp(25,'C');
+
+      /*
+      function greet(name = 'there'){
+        console.log('Hello ' +name);
+      }
+      */
+      //  greet('Sreenu');
+      // greet();
+    </script>
+  </body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Calculator</title>
+  </head>
+  <body>
+    <p>Calculator</p>
+    <p>   <button onclick="calculate('1');">1</button>
+          <button onclick="calculate('2');">2</button>  
+          <button onclick="calculate('3');">3</button> 
+          <button onclick="
+            calculate(' + ');
+          ">+</button>
+    </p>
+
+    <p>   <button onclick="calculate('4');">4</button>  
+          <button onclick="calculate('5');">5</button>  
+          <button onclick="calculate('6');">6</button> 
+          <button onclick="
+            calculate(' - ');
+          ">-</button>
+    </p>
+
+    <p>   <button onclick="calculate('7');">7</button>  
+          <button onclick="calculate('8');">8</button>  
+          <button onclick="calculate('9');">9</button> 
+          <button onclick="
+            calculate(' * ');
+          ">*</button>
+    </p>
+
+     <p>   <button onclick="calculate('0');">0</button> 
+           <button onclick="calculate('.')">.</button> 
+           <button onclick=" let ans =Function(calculation());
+                    console.log(ans);">=</button>
+                    
+            <button onclick="
+        calculate(' / ');
+      ">/</button>
+    </p>
+  
+
+    <p><button onclick="
+                  calculation='';
+                  console.log(calculation);
+                  ">Clear
+      </button>
+    </p>
+
+
+    <script>
+      let calculation='';
+      function calculate(value){
+        calculation += value;
+        console.log(calculation);
+      }
+      
+    </script>
+  </body>
+</html>

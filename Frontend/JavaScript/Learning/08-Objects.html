@@ -6,7 +6,7 @@
 
   <body>
     <script>
-      console.log(localStorage.getItem('mesaage'));
+      
       /*
       const products={
         price:230000,
@@ -24,6 +24,8 @@
       delete products.zsecurity;
       console.log(products);
       */
+      /*
+      console.log(localStorage.getItem('mesaage'));
       const product2={name:'Shirts',rating:{start:4.5,count:100},fun : function myfunction(){ console.log('We are in the Object mehtod.')}};
       console.log(product2['name']);
       console.log(product2['rating']);
@@ -34,6 +36,36 @@
       console.log(jsonString);
       console.log(JSON.parse(jsonString));
       localStorage.setItem('mesaage','Hello');
+      */ 
+      console.log('hello'.length);
+      console.log('hello'.toUpperCase());
+      console.log('hello'.toLowerCase());
+
+      const obj={name:'Sreenu',age:23};
+      const obj1 = obj;
+      obj1.name='Kavya';
+      console.log(obj);
+      /* In this it is shortcut for let name = obj.name; we write below like that for shortcut and this is called destructing it is easier way to take out values from the objects.
+      if One object is pointing to another same object if we change any of one both will change.Object check refernce pointing not the values inside the objects.
+      let {name}=obj;
+      let {age}=obj;
+      console.log(name);
+      console.log(age);
+      */
+
+      // Next Shorthand Property In this First we created the object, then we have deconstructed it and we are constructing the object with only one values instead of the key value pair
+      // Why because when we have same property and that property has same variable we can do that.
+      const object1 = {name:'Sreenu'};
+      let {name}=object1;
+      const object2={name};
+      console.log(object2);
+
+      // Next Shorthand Method
+      // We can write method like that only insetaed of creating the method : function myfunction(){console.log('method')}
+      const object3={name,method(){
+        console.log('method');
+      }}
+      object3.method();
     </script>
   </body>
 
