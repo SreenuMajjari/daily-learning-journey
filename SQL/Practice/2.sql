@@ -302,3 +302,45 @@ SELECT DISTINCT user_id
 FROM GroupedLogins
 GROUP BY user_id, grp
 HAVING COUNT(*) >= 3;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

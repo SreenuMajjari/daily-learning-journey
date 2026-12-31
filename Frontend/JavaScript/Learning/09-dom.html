@@ -1,15 +1,186 @@
-<!DOCTYPE html>
+DOCTYPE html>
 <html>
   <head>
     <title>DOM</title>
   </head>
 
   <body>
+    <!-- This is for removing the event listnener -->
+     <button id="btw">Click Me</button>
+     <button id="remove">Remove</button>
+
+    <!--This is For Event Capturing This work is opposite to the event bubblgin[bottom to top]-->
+    <!-- Example-1 Top to Bottom -->
+     <!-- <div id="grandparent">GrandParent
+      <div id="parent">Parent
+        <button id="child">Click</button>
+      </div>
+     </div> -->
+
+    <!--This is End for Event Capturing-->
+
+
+  <!--Next is for the Event Bubbling-->
+    <!--<div id="parent">
+      Parent
+      <button id="child">Child</button>
+    </div>
+  -->
+
+    <!-- <div id="grandparent">
+      <div id="parent1">
+        <button id="child1">Click Me</button>
+      </div>
+    </div> -->
+  <!-- This is end for Even Bubbling-->
+
+    <!--
+    <h1 id="heading1">This is Heading</h1>
+    <h1 id="heading">HI</h1>
+    <p class="intro">My Name is Sreenu Majjari.</p>
+    <p class="intro"> I recently Graduated.</p>
+    <p class="intro">Currently i am looking for an opportunity </p>
+    <p class="intro">where i can apply my skills and learn more Tech Stack</p>
+    <p id="tempo">Change This</p>
+
+    <button id="btw">This is for Temporary</button>
+    -->
+  
+
+
     <!-- <p class="greet">Hi Sreenu</p> -->
-    <h1>I love My Self</h1>
+    <!-- <h1>I love My Self</h1>
     <p class="greet">Hey Bro How are you?</p>
-    <p>Fine Bro what about you?</p>
+    <p>Fine Bro what about you?</p> -->
     <script>
+      // Removing the Event Listner
+      let btw=document.getElementById('btw');
+      let remove=document.getElementById('remove');
+
+      function greet(){
+        console.log('Hi Sreenu');
+      }
+      btw.addEventListener("click",greet);
+      remove.addEventListener("click",function(){
+        btw.removeEventListener("click",greet);
+      });
+
+      // Ending for Remove Even Listener
+
+
+      //  This is Start For Event Capturing
+
+      // Example-1
+        // let grandparent = document.getElementById("grandparent");
+        // let parent = document.getElementById("parent");
+        // let child = document.getElementById("child");
+
+        // grandparent.addEventListener("click", function() {
+        //     console.log("Grandparent clicked");
+        // }, true);
+
+        // parent.addEventListener("click", function() {
+        //     console.log("Parent clicked");
+        // }, true);
+
+        // child.addEventListener("click", function() {
+        //     console.log("Child clicked");
+        // }, true);
+
+      // This is End For Event Capturing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      // This is for Bubbling Starts
+      /* let parent=document.getElementById('parent');
+      let child=document.getElementById('child');
+      parent.addEventListener("click",function(){
+        console.log('Parent');
+      })
+      child.addEventListener("click",function(){
+        console.log('Child');
+      })
+      */
+      /* In this above we will get Child then Parent why because
+      we clciked from the child then child get the priority then parent*/
+
+      // This is End for Bubbling First Practice
+
+      // This is Another Example
+      // let parent1=document.getElementById('parent1');
+      // let child1=document.getElementById('child1');
+      // let grandparent=document.getElementById('grandparent');
+      // parent1.addEventListener("click",function(){
+      //   console.log('Parent1'); 
+      // })
+      // child1.addEventListener("click",function(){
+      //   console.log('Child1');
+      // })
+      // grandparent.addEventListener("click",function(){
+      //   console.log('GrandParent');
+      // })
+      
+
+
+
+      // function changeMessage(){
+      //   let as=document.getElementById('tempo');
+      //   as.innerText='This Has Changed.'
+      // }
+      // This is another way of the above one
+
+      /*
+      let btw=document.getElementById('btw');
+      btw.addEventListener("click",function(){
+        let ans=document.getElementById('tempo');
+        ans.innerText='This changed to another diff';
+      })
+      btw.addEventListener("click",function(){
+        console.log('A');
+      })
+      btw.addEventListener("click",function(){
+        console.log('B');
+      })
+
+      btw.addEventListener("click",function(event){
+        console.log("Hello");
+        console.log(event.type);
+        console.log(even.target);
+      });
+
+      
+      let ans =document.getElementById('heading1');
+      ans.classList.add("active");
+      ans.classList.remove("active");
+      ans.classList.toggle("active");
+      ans.classList.contains("contains");
+
+
+      let res1=document.getElementById('heading');
+      res1.style.color='green';
+      res1.style.backgroundColor='yellow';
+      res1.style.fontSize='60px'
+      let res=document.getElementsByClassName('intro');
+      for(let i=0;i<res.length;i++){
+        res[i].style.color="red";
+      }
+      
+      console.log(res.length);
+      document.querySelector('.temp').innerHTML='<p>I love You Kavya.</p>'
+      */
+
+
       /*
       document.body.innerHTML='Bye';
       document.title='Nice';
@@ -22,10 +193,11 @@
      console.log(document.body.innerHTML);
      document.body.innerHTML='Hello Sreenu';
      */
-      console.log(document.querySelectorAll('p'));
-      console.log(document.querySelector('.greet'));
+      // console.log(document.querySelectorAll('p'));
+      // console.log(document.querySelector('.greet'));
 
     </script>
 
   </body>
 </html>
+

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DOM</title>
+  </head>
+  <body>
+    
+    <!-- Double Click Mouse Over -->
+     <!-- Move your mouse here -->
+     <button id="btn">Move your mouse Here</button>
+    <script>
+
+
+      // Move your mouse here
+      let mouse=document.getElementById('btn');
+      mouse.addEventListener("mouseover",function(){
+        // mouse.style.backgroundColor='yellow';
+        // mouse.style.color='red';
+        console.log('Mouse On');
+      });
+      mouse.addEventListener("mouseout",function(){
+        // mouse.style.backgroundColor='white';
+        console.log('Mouse off');
+      })
+
+      mouse.addEventListener("mouseup",function(){
+        console.log('Up');
+      });
+
+      mouse.addEventListener("mousedown",function(){
+        console.log("Down");
+      })
+
+      mouse.addEventListener("mousemove",function(){
+        console.log("Mouse Move");
+      });
+
+    </script>
+  </body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DOM2</title>
+  </head>
+  <body>
+    <!-- // Navigations is used -->
+     <div id="parent">
+      <h2 id="child2">Srien</h2>
+      <p id="child1">Sreenu</p>
+      
+      <button id="child3">Sreen</button>
+     </div>
+
+
+    <!-- <div id="parent">
+      <p id="child">Hello</p>
+    </div> -->
+
+    <!-- <p id="hello">Hello My Self</p>
+    <div id="container"></div> -->
+
+    <!-- <form id="form">
+      <input type="text" id="name">
+      <button type="submit">Submit</button>
+    </form> -->
+
+<!-- 
+    <input type="text" id="username"> -->
+
+    <script>
+      // Navigation
+      let parent =document.getElementById("parent");
+      console.log(parent.child);
+      let heading=document.getElementById("child2");
+      console.log(heading.parentElement);
+
+
+
+
+      // deleting only the child, by using the parent class
+      // let parent=document.getElementById('parent');
+      // let child=document.getElementById('child');
+      // parent.removeChild(child);
+
+      // deleteing the element it will dleet the elemnt in the html page and also when we delete the parent element then total will be deleted.
+      // let rem=document.getElementById("hello");
+      // rem.remove();
+
+      // Creating the para to add in the div
+      // let ct=document.createElement("p");
+      // ct.innerHTML="Learning JavaScript";
+      // let container = document.getElementById('container');
+      
+      // container.appendChild(ct);
+
+
+
+      // Here we created the paragraph but it stored in the memory but we want to show in the html
+      // let create=document.createElement("h1");
+      // create.innerText="Hello Sreenu";
+      // console.log(create);
+
+      // Here we created the appendchild to display the created element in the html document
+      // document.body.appendChild(create);
+
+
+
+
+
+
+      // Form submitted here
+      // let form=document.getElementById('form');
+      // form.addEventListener("submit",function(){
+      //   event.preventDefault();
+      //   console.log("Form submitted.");
+      // });
+
+
+      // let ty=document.getElementById('username');
+      
+      // In the Field Box After every character we enter it gives Example JAVA J  JA JAV JAVA This gives like this
+      // ty.addEventListener("input",function(){
+      //   console.log(ty.value);
+      // });
+
+      // This gives when we move out from this and we click somewhere else then it gives full input.
+      // ty.addEventListener("change",function(){
+      //   console.log(ty.value);
+      // });
+
+      // When we enter the input and we moed out from there and clicked some where else then in the condole we willl get the input lost the fcous because we used the blur
+      // ty.addEventListener("blur",function(){
+      //   console.log("Input lost focus");
+      // });
+
+      // when we are trying to press into the field box thenit gives the we are focusing.
+      // ty.addEventListener("focus",function(){
+      //   console.log("We are focusing.");
+      // });
+    </script>
+  </body>
+</html>
+
+<!-- Property  	            Purpose
+parentElement	          Get parent element
+children	              Get all child elements
+firstElementChild	      Get first child element
+lastElementChild	      Get last child element
+nextElementSibling	    Get next sibling element
+previousElementSibling	Get previous sibling element
+firstChild	            Get first child node
+lastChild	              Get last child node -->
